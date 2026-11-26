@@ -3,10 +3,11 @@ import {
   Phone,
   MapPin,
   Clock,
-  MessageCircle,
   Ghost,
   Heart,
 } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
+
 
 const Footer = () => {
   const whatsappUrl = "https://wa.me/33661111660";
@@ -22,7 +23,7 @@ const Footer = () => {
           <div>
             <Link to="/">
               <img
-                src="/src/assets/logo.jpg"
+                src="/src/assets/logo.webp"
                 alt="Wawa Pastelles"
                 className="mb-5 h-24 w-auto object-contain"
               />
@@ -141,7 +142,7 @@ const Footer = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-whatsapp px-5 py-3 text-sm font-semibold text-white transition hover:bg-green-700"
             >
-              <MessageCircle size={19} />
+              <FaWhatsapp size={19} />
               Commander sur WhatsApp
             </a>
 

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-import { Menu, X, MessageCircle } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 
 const navigation = [
   { name: "Accueil", path: "/" },
@@ -26,7 +27,7 @@ const Header = () => {
           className="absolute left-5 top-1 z-50 lg:left-10"
         >
           <img
-            src="/src/assets/logo.jpg"
+            src="/src/assets/logo.webp"
             alt="Wawa Pastelles"
             className="h-[100px] w-[100px] rounded-full object-contain drop-shadow-lg lg:h-[150px] lg:w-[150px]"
           />
@@ -72,7 +73,7 @@ const Header = () => {
           rel="noopener noreferrer"
           className="hidden items-center gap-2 whitespace-nowrap rounded-full border-2 border-white bg-gradient-to-b from-[#10B909] to-[#078000] px-5 py-2.5 font-semibold text-white shadow-md transition-all duration-300 hover:brightness-110 lg:flex"
         >
-          <MessageCircle size={26} />
+          <FaWhatsapp size={28} />
           WhatsApp
         </a>
 
@@ -113,13 +114,14 @@ const Header = () => {
               </NavLink>
             ))}
 
+            {/* Bouton WhatsApp mobile */}
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-2 flex items-center justify-center gap-3 rounded-full border-2 border-white bg-[#079600] px-6 py-3 font-semibold text-white"
             >
-              <MessageCircle size={24} />
+              <FaWhatsapp size={26} />
               WhatsApp
             </a>
 

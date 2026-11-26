@@ -1,5 +1,5 @@
-import bissapRouge from "../assets/bissaprouge.png";
-import bissapBlanc from "../assets/bissapblanc.png";
+import bissapRouge from "../assets/bissaprouge.webp";
+import bissapBlanc from "../assets/bissapblanc.webp";
 
 const boissons = [
   {

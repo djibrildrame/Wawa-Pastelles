@@ -1,4 +1,5 @@
-import { MessageCircle } from "lucide-react";
+
+import { FaWhatsapp } from "react-icons/fa";
 
 const Hero = () => {
   return (
@@ -7,7 +8,7 @@ const Hero = () => {
       {/* Photographie */}
     <div className="absolute inset-0">
   <img
-    src="/src/assets/Empanadas dorées, sauces et jus Wawa.png"
+    src="/src/assets/Empanadas dorées, sauces et jus Wawa.webp"
     alt="Pastelles et bissaps Wawa Pastelles"
     className="absolute right-0 top-0 h-full w-full object-contain object-right md:w-[80%]"
     fetchPriority="high"
@@ -59,7 +60,7 @@ const Hero = () => {
             rel="noopener noreferrer"
             className="mt-6 inline-flex w-full items-center justify-center gap-3 rounded-full border-2 border-white bg-gradient-to-b from-[#12B509] to-[#078000] px-5 py-4 font-bold text-white shadow-lg transition hover:brightness-110"
           >
-            <MessageCircle size={28} />
+            <FaWhatsapp size={28} />
             Commander sur WhatsApp
           </a>
 

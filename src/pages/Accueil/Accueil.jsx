@@ -2,6 +2,7 @@ import Hero from "./Hero"
 import Avantages from "../../components/Avantages";
 import Boissons from "../../components/Boissons";
 import Specialite from "./Specialite";
+import ProjetSolidaireBanner from "../../components/ProjetSolidaireBanner";
 
 const Accueil = () => {
   return (
@@ -11,6 +12,7 @@ const Accueil = () => {
       <Avantages/>
       <Boissons/>
       <Specialite/>
+      <ProjetSolidaireBanner />
 
    
     </section>

@@ -8,8 +8,8 @@ import ScrollToTop from "./components/ScrollToTop";
 
 // Pages principales
 import Accueil from "./pages/Accueil/Accueil";
-import CarteTarifs from "./pages/CarteTarifs";
-import NotreHistoire from "./pages/NotreHistoire";
+import CarteTarifs from "./pages/Carte/CarteTarifs";
+import NotreHistoire from "./pages/Histoire/NotreHistoire";
 import ProjetSolidaire from "./pages/ProjetSolidaire";
 
 // Pages secondaires
